@@ -1,0 +1,1 @@
+Construction uses the reversible eight-stage clock in Scripts/Animation/ConstructionManager.cs. Floor and roof animation is evaluated directly from normalized time in BuildingManager, without sampling animation clips.

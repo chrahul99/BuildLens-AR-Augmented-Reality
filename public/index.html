@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#f2f2ef"><meta name="description" content="Explore Courtyard House in 3D or bring it to life on the printed floor plan using your phone camera."><title>BuildLens · Courtyard House</title><link href="style.css" rel="stylesheet"></head>
+<body>
+<video id="feed" muted playsinline></video>
+<canvas id="unity" tabindex="0"></canvas>
+<div id="app"></div>
+<script src="Build/WebGL.loader.js"></script>
+<script>
+window.buildConfig={
+ dataUrl:"Build/WebGL.data",
+ frameworkUrl:"Build/WebGL.framework.js",codeUrl:"Build/WebGL.wasm",
+ companyName:"BuildLens",productName:"BuildLens",productVersion:"1.0",streamingAssetsUrl:"StreamingAssets",
+ webglContextAttributes:{alpha:false,premultipliedAlpha:false},matchWebGLToCanvasSize:false,autoSyncPersistentDataPath:true
+};
+</script>
+<script type="module" src="app.js"></script>
+</body></html>

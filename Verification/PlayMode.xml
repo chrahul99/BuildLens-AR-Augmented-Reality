@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.1769259">
+  <test-suite type="TestSuite" id="1011" name="BuildLens" fullname="BuildLens" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.176926" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1005" name="BuildLens.Play.dll" fullname="Library/ScriptAssemblies/BuildLens.Play.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.173198" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="80123" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1006" name="BuildLens" fullname="BuildLens" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.172921" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1007" name="Tests" fullname="BuildLens.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.172819" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="ExperienceTests" fullname="BuildLens.Tests.ExperienceTests" classname="BuildLens.Tests.ExperienceTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.172374" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="HouseRespondsToCommands" fullname="BuildLens.Tests.ExperienceTests.HouseRespondsToCommands" methodname="HouseRespondsToCommands" classname="BuildLens.Tests.ExperienceTests" runstate="Runnable" seed="42670865" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.114757" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="ModelSpaceDimensions" fullname="BuildLens.Tests.ExperienceTests.ModelSpaceDimensions" methodname="ModelSpaceDimensions" classname="BuildLens.Tests.ExperienceTests" runstate="Runnable" seed="839240410" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.024584" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="ProfilesAtSection" fullname="BuildLens.Tests.ExperienceTests.ProfilesAtSection" methodname="ProfilesAtSection" classname="BuildLens.Tests.ExperienceTests" runstate="Runnable" seed="621660764" result="Passed" start-time="2026-12-22 19:54:33Z" end-time="2026-12-22 19:54:33Z" duration="0.028237" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: ~/Library/Application Support/BuildLens/BuildLens/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

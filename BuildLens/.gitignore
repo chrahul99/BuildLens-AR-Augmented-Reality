@@ -1,0 +1,14 @@
+/Library/
+/Temp/
+/Obj/
+/Builds/
+/Logs/
+/UserSettings/
+/Data/
+*.csproj
+*.sln*
+*.blend1
+__pycache__/
+node_modules/
+.DS_Store
+/Authoring/work/

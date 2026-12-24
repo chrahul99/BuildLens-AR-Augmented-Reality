@@ -1,0 +1,1 @@
+The active template is in Assets/WebGLTemplates/BuildLens. Unity enumerates project templates from that location. Its responsive controls call UIManager through SendMessage. The uGUI dimension overlay renders in the Unity player.

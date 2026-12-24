@@ -1,0 +1,14 @@
+/WebGL/
+/build.log
+.vercel/
+.env
+.env.*
+*.pem
+*.p12
+*.key
+.venv/
+node_modules/
+.DS_Store
+__pycache__/
+.vscode/
+.idea/

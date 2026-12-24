@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.0675909">
+  <test-suite type="TestSuite" id="1000" name="BuildLens" fullname="BuildLens" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.067591" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="BuildLens.Edit.dll" fullname="Library/ScriptAssemblies/BuildLens.Edit.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.064405" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="79392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1010" name="BuildLens" fullname="BuildLens" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.064223" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1011" name="Tests" fullname="BuildLens.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.064147" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="DesignTests" fullname="BuildLens.Tests.DesignTests" classname="BuildLens.Tests.DesignTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.063709" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="AnchorFromKnownTarget" fullname="BuildLens.Tests.DesignTests.AnchorFromKnownTarget" methodname="AnchorFromKnownTarget" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="1904798642" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.007483" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="FeetAndStairPitch" fullname="BuildLens.Tests.DesignTests.FeetAndStairPitch" methodname="FeetAndStairPitch" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="1456207819" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.000408" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="PackageContainsFurnishedRoomsAndStairs" fullname="BuildLens.Tests.DesignTests.PackageContainsFurnishedRoomsAndStairs" methodname="PackageContainsFurnishedRoomsAndStairs" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="814475321" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.047339" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="RoomDimensionsAndVoids" fullname="BuildLens.Tests.DesignTests.RoomDimensionsAndVoids" methodname="RoomDimensionsAndVoids" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="1447712750" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.001443" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="SectionUsesIntersection" fullname="BuildLens.Tests.DesignTests.SectionUsesIntersection" methodname="SectionUsesIntersection" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="1573265566" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.000151" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="StageReversal" fullname="BuildLens.Tests.DesignTests.StageReversal" methodname="StageReversal" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="229290634" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.000154" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="SunNoonAndNorth" fullname="BuildLens.Tests.DesignTests.SunNoonAndNorth" methodname="SunNoonAndNorth" classname="BuildLens.Tests.DesignTests" runstate="Runnable" seed="2036014595" result="Passed" start-time="2026-12-22 19:54:12Z" end-time="2026-12-22 19:54:12Z" duration="0.000347" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: ~/Library/Application Support/BuildLens/BuildLens/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

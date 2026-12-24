@@ -1,0 +1,635 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fb91a7a5f9ce4a0f8218eb7cdae41f5, type: 3}
+  m_Name: House01
+  m_EditorClassIdentifier: BuildLens::BuildLens.HouseDefinition
+  plan:
+    rooms:
+    - name: Entry
+      f: 0
+      x: -3
+      z: -5
+      X: 1
+      Z: 1
+      sx: -1.75
+      sz: -3.5
+      h: 3
+    - name: Living
+      f: 0
+      x: 1
+      z: -5
+      X: 8
+      Z: 0
+      sx: 2
+      sz: -2
+      h: 6.25
+    - name: Dining
+      f: 0
+      x: 1
+      z: 0
+      X: 4.5
+      Z: 5
+      sx: 1.6
+      sz: 1
+      h: 3
+    - name: Kitchen
+      f: 0
+      x: 4.5
+      z: 0
+      X: 8
+      Z: 5
+      sx: 5.7
+      sz: 2.85
+      h: 3
+    - name: Guest
+      f: 0
+      x: -8
+      z: 1
+      X: -4
+      Z: 5
+      sx: -4.85
+      sz: 2
+      h: 3
+    - name: Bath
+      f: 0
+      x: -4
+      z: 2
+      X: -2
+      Z: 5
+      sx: -3
+      sz: 2.65
+      h: 3
+    - name: Garage
+      f: 0
+      x: -8
+      z: -5
+      X: -3
+      Z: 1
+      sx: -3.7
+      sz: -1
+      h: 3
+    - name: Main suite
+      f: 1
+      x: -8
+      z: -5
+      X: -3
+      Z: 0
+      sx: -4.1
+      sz: -2
+      h: 3
+    - name: Bedroom
+      f: 1
+      x: -8
+      z: 2
+      X: -4
+      Z: 5
+      sx: -4.65
+      sz: 2.8
+      h: 3
+    - name: En suite
+      f: 1
+      x: -8
+      z: 0
+      X: -5.5
+      Z: 2
+      sx: -6
+      sz: 1
+      h: 3
+    - name: Shower
+      f: 1
+      x: -4
+      z: 3
+      X: -2
+      Z: 5
+      sx: -3.3
+      sz: 3.6
+      h: 3
+    - name: Wardrobe
+      f: 1
+      x: -5.5
+      z: 0
+      X: -3
+      Z: 2
+      sx: -4.6
+      sz: 1
+      h: 3
+    - name: Balcony
+      f: 1
+      x: -8
+      z: -6.9
+      X: 1
+      Z: -5
+      sx: -4
+      sz: -6
+      h: 3
+    - name: Office
+      f: 1
+      x: 4.5
+      z: 0
+      X: 8
+      Z: 5
+      sx: 5.3
+      sz: 1
+      h: 3
+    - name: Lounge
+      f: 1
+      x: 1
+      z: 0
+      X: 4.5
+      Z: 5
+      sx: 1.7
+      sz: 3.9
+      h: 3
+    - name: Landing
+      f: 1
+      x: -3
+      z: -5
+      X: 1
+      Z: 0
+      sx: -2
+      sz: -2
+      h: 3
+    barriers:
+    - x: -8
+      z: -5
+      X: -7.575
+      Z: -5
+      f: 0
+    - x: -7.575
+      z: -5
+      X: -3.625
+      Z: -5
+      f: 0
+    - x: -3.625
+      z: -5
+      X: -3
+      Z: -5
+      f: 0
+    - x: -3
+      z: -5
+      X: -2.42
+      Z: -5
+      f: 0
+    - x: -1.08
+      z: -5
+      X: 1
+      Z: -5
+      f: 0
+    - x: 1
+      z: -5
+      X: 1.39
+      Z: -5
+      f: 0
+    - x: 1.39
+      z: -5
+      X: 7.71
+      Z: -5
+      f: 0
+    - x: 7.71
+      z: -5
+      X: 8
+      Z: -5
+      f: 0
+    - x: 8
+      z: -5
+      X: 8
+      Z: -4.635
+      f: 0
+    - x: 8
+      z: -4.635
+      X: 8
+      Z: -0.485
+      f: 0
+    - x: 8
+      z: -0.485
+      X: 8
+      Z: 0
+      f: 0
+    - x: 8
+      z: 0
+      X: 8
+      Z: 0.6
+      f: 0
+    - x: 8
+      z: 0.6
+      X: 8
+      Z: 4.1
+      f: 0
+    - x: 8
+      z: 4.1
+      X: 8
+      Z: 5
+      f: 0
+    - x: -8
+      z: -5
+      X: -8
+      Z: -3.5
+      f: 0
+    - x: -8
+      z: -3.5
+      X: -8
+      Z: -0.9
+      f: 0
+    - x: -8
+      z: -0.9
+      X: -8
+      Z: 1
+      f: 0
+    - x: -8
+      z: 1
+      X: -8
+      Z: 2.575
+      f: 0
+    - x: -8
+      z: 2.575
+      X: -8
+      Z: 4.425
+      f: 0
+    - x: -8
+      z: 4.425
+      X: -8
+      Z: 5
+      f: 0
+    - x: -8
+      z: 5
+      X: -7.325
+      Z: 5
+      f: 0
+    - x: -7.325
+      z: 5
+      X: -4.675
+      Z: 5
+      f: 0
+    - x: -4.675
+      z: 5
+      X: -4
+      Z: 5
+      f: 0
+    - x: -4
+      z: 5
+      X: -3.56
+      Z: 5
+      f: 0
+    - x: -3.56
+      z: 5
+      X: -2.44
+      Z: 5
+      f: 0
+    - x: -2.44
+      z: 5
+      X: -0.715
+      Z: 5
+      f: 0
+    - x: -0.715
+      z: 5
+      X: 0.715
+      Z: 5
+      f: 0
+    - x: 0.715
+      z: 5
+      X: 1
+      Z: 5
+      f: 0
+    - x: 1
+      z: 5
+      X: 1.29
+      Z: 5
+      f: 0
+    - x: 1.29
+      z: 5
+      X: 4.21
+      Z: 5
+      f: 0
+    - x: 4.21
+      z: 5
+      X: 4.5
+      Z: 5
+      f: 0
+    - x: 4.5
+      z: 5
+      X: 4.91
+      Z: 5
+      f: 0
+    - x: 4.91
+      z: 5
+      X: 7.59
+      Z: 5
+      f: 0
+    - x: 7.59
+      z: 5
+      X: 8
+      Z: 5
+      f: 0
+    - x: -8
+      z: -5
+      X: -7.575
+      Z: -5
+      f: 1
+    - x: -3.625
+      z: -5
+      X: -3
+      Z: -5
+      f: 1
+    - x: -3
+      z: -5
+      X: -2.525
+      Z: -5
+      f: 1
+    - x: 0.225
+      z: -5
+      X: 1
+      Z: -5
+      f: 1
+    - x: 1
+      z: -5
+      X: 1.39
+      Z: -5
+      f: 1
+    - x: 1.39
+      z: -5
+      X: 7.71
+      Z: -5
+      f: 1
+    - x: 7.71
+      z: -5
+      X: 8
+      Z: -5
+      f: 1
+    - x: 8
+      z: -5
+      X: 8
+      Z: -4.635
+      f: 1
+    - x: 8
+      z: -4.635
+      X: 8
+      Z: -0.485
+      f: 1
+    - x: 8
+      z: -0.485
+      X: 8
+      Z: 0
+      f: 1
+    - x: 8
+      z: 0
+      X: 8
+      Z: 0.6
+      f: 1
+    - x: 8
+      z: 0.6
+      X: 8
+      Z: 4.1
+      f: 1
+    - x: 8
+      z: 4.1
+      X: 8
+      Z: 5
+      f: 1
+    - x: -8
+      z: -5
+      X: -8
+      Z: -3.5
+      f: 1
+    - x: -8
+      z: -3.5
+      X: -8
+      Z: -0.9
+      f: 1
+    - x: -8
+      z: -0.9
+      X: -8
+      Z: 2
+      f: 1
+    - x: -8
+      z: 2
+      X: -8
+      Z: 2.575
+      f: 1
+    - x: -8
+      z: 2.575
+      X: -8
+      Z: 4.425
+      f: 1
+    - x: -8
+      z: 4.425
+      X: -8
+      Z: 5
+      f: 1
+    - x: -8
+      z: 5
+      X: -7.325
+      Z: 5
+      f: 1
+    - x: -7.325
+      z: 5
+      X: -4.675
+      Z: 5
+      f: 1
+    - x: -4.675
+      z: 5
+      X: -4
+      Z: 5
+      f: 1
+    - x: -4
+      z: 5
+      X: -3.56
+      Z: 5
+      f: 1
+    - x: -3.56
+      z: 5
+      X: -2.44
+      Z: 5
+      f: 1
+    - x: -2.44
+      z: 5
+      X: -0.715
+      Z: 5
+      f: 1
+    - x: -0.715
+      z: 5
+      X: 0.715
+      Z: 5
+      f: 1
+    - x: 0.715
+      z: 5
+      X: 1
+      Z: 5
+      f: 1
+    - x: 1
+      z: 5
+      X: 1.29
+      Z: 5
+      f: 1
+    - x: 1.29
+      z: 5
+      X: 4.21
+      Z: 5
+      f: 1
+    - x: 4.21
+      z: 5
+      X: 4.5
+      Z: 5
+      f: 1
+    - x: 4.5
+      z: 5
+      X: 4.91
+      Z: 5
+      f: 1
+    - x: 4.91
+      z: 5
+      X: 7.59
+      Z: 5
+      f: 1
+    - x: 7.59
+      z: 5
+      X: 8
+      Z: 5
+      f: 1
+    - x: -3
+      z: -5
+      X: -3
+      Z: -0.55
+      f: 0
+    - x: -3
+      z: 0.43
+      X: -3
+      Z: 1
+      f: 0
+    - x: -8
+      z: 1
+      X: -3
+      Z: 1
+      f: 0
+    - x: -4
+      z: 1
+      X: -4
+      Z: 1.11
+      f: 0
+    - x: -4
+      z: 2.11
+      X: -4
+      Z: 5
+      f: 0
+    - x: -4
+      z: 2
+      X: -3.39
+      Z: 2
+      f: 0
+    - x: -2.49
+      z: 2
+      X: -2
+      Z: 2
+      f: 0
+    - x: -2
+      z: 2
+      X: -2
+      Z: 5
+      f: 0
+    - x: -3
+      z: -5
+      X: -3
+      Z: -2
+      f: 1
+    - x: -3
+      z: -1
+      X: -3
+      Z: 2
+      f: 1
+    - x: -8
+      z: 0
+      X: -6.43
+      Z: 0
+      f: 1
+    - x: -5.57
+      z: 0
+      X: -5.5
+      Z: 0
+      f: 1
+    - x: -5.5
+      z: 0
+      X: -5.05
+      Z: 0
+      f: 1
+    - x: -3.95
+      z: 0
+      X: -3
+      Z: 0
+      f: 1
+    - x: -5.5
+      z: 0
+      X: -5.5
+      Z: 2
+      f: 1
+    - x: -8
+      z: 2
+      X: -3
+      Z: 2
+      f: 1
+    - x: -4
+      z: 2
+      X: -4
+      Z: 2.07
+      f: 1
+    - x: -4
+      z: 2.97
+      X: -4
+      Z: 3.32
+      f: 1
+    - x: -4
+      z: 4.18
+      X: -4
+      Z: 5
+      f: 1
+    - x: -4
+      z: 3
+      X: -2
+      Z: 3
+      f: 1
+    - x: -2
+      z: 3
+      X: -2
+      Z: 5
+      f: 1
+    - x: 4.5
+      z: 0
+      X: 4.5
+      Z: 0.86
+      f: 1
+    - x: 4.5
+      z: 1.86
+      X: 4.5
+      Z: 5
+      f: 1
+    area: 277.05
+    height: 6.88
+    width: 32.67
+  palette:
+  - {fileID: 2100000, guid: 92031d2c635ca44ef9c182623be0a59c, type: 2}
+  - {fileID: 2100000, guid: 1a943703e8fa44a99a47d6a47b32883b, type: 2}
+  - {fileID: 2100000, guid: b089d786db1f44fb6a324b51749e80e7, type: 2}
+  - {fileID: 2100000, guid: b3125aee988cc41e7be782b0ebc1c465, type: 2}
+  - {fileID: 2100000, guid: 236796b22209d4489b94518f46004b24, type: 2}
+  - {fileID: 2100000, guid: 3718cf901312b476f98298c65ae280ec, type: 2}
+  - {fileID: 2100000, guid: 13124332066eb41cd8780eecf69e6ebe, type: 2}
+  - {fileID: 2100000, guid: 48459d71d88a84f7890200004b9b8f71, type: 2}
+  - {fileID: 2100000, guid: 6d2cc1846c632466f9271cc394047923, type: 2}
+  - {fileID: 2100000, guid: 13ecc0cc30e2c42f083e96d070503287, type: 2}
+  - {fileID: 2100000, guid: 3eac55bcd88a1469b8a67a833fbd468f, type: 2}
+  - {fileID: 2100000, guid: 3c274596b1f39461da6d5a8f5d5610b9, type: 2}
+  - {fileID: 2100000, guid: d871ccf9448a847b2a427a949568b187, type: 2}
+  - {fileID: 2100000, guid: e10bb996772bd41f0af9f4156a749f8e, type: 2}
+  - {fileID: 2100000, guid: d5b0ce9dd60134481b6644add7913963, type: 2}
+  - {fileID: 2100000, guid: ffd437a87cc174deb85e5d8224da778c, type: 2}
+  - {fileID: 2100000, guid: 1a4a3ddd9f4c94b198144207b7ad51df, type: 2}
+  - {fileID: 2100000, guid: 6ddd0103c2a804b98acccdef3a89929f, type: 2}
+  - {fileID: 2100000, guid: 9c36459d8a04442099e439089fe471d7, type: 2}
+  - {fileID: 2100000, guid: b188d4911d1a648b6b4e9e2497df0781, type: 2}
