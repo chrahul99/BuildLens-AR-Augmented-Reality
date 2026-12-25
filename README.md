@@ -1,4 +1,4 @@
-# BuildLens
+# BuildLens AR (Augmented Reality)
 ### See Beyond the Blueprint.
 
 An interactive study of Courtyard House 01, a furnished two-storey home with a double-height living space, deep balcony and pool. The browser player is built in Unity 6000.6.0f1 with URP 17.6.0, Input System 1.20.0 and MindAR 1.2.5. It recognizes one specific ground-floor drawing.
